@@ -1,5 +1,22 @@
-scikit-learn
-pandas
-xgboost
-matplotlip
-seaborn
+# เครื่องมือ build ควรอยู่บนสุด
+pip>=24.2
+setuptools>=68.0.0
+wheel>=0.41.0
+
+# ถ้าเป็นแอป Streamlit ให้ใส่ (ถ้าไม่ใช้ ลบบรรทัดนี้ได้)
+streamlit==1.36.0
+
+# วิทย์ข้อมูลหลัก
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.11.4
+scikit-learn==1.4.2
+xgboost==2.0.3
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# แกน markdown/render ที่มักชน ให้ตรึงไว้
+rich==13.7.1
+markdown-it-py==3.0.0
+mdurl==0.1.2
+pygments==2.18.0
